@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="htmlTag">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Issa Corporation - Buy smartphones, laptops, PCs, and PlayStation consoles with free delivery and maintenance services.">
+  <title>Issa Corporation - Home</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/25/25694.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="loading">
+    <div class="loader"></div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span>Issa</span>Corp
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nav-link active" data-i18n="home">Home</a></li>
+      <li><a href="products.html" class="nav-link" data-i18n="products">Products</a></li>
+      <li><a href="contact.html" class="nav-link" data-i18n="contact">Contact Us</a></li>
+      <li><a href="login.html" class="nav-link" data-i18n="login">Login</a></li>
+    </ul>
+    <div class="nav-icons">
+      <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+      </div>
+      <div class="lang-selector">
+        <select id="languageSelect">
+          <option value="en">EN</option>
+          <option value="ar">العربية</option>
+          <option value="fr">FR</option>
+          <option value="tr">TR</option>
+          <option value="de">DE</option>
+        </select>
+      </div>
+      <a href="cart.html" class="nav-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1 data-i18n="heroTitle">Welcome to Issa Corporation</h1>
+      <p data-i18n="heroDesc">Your trusted source for smartphones, laptops, PCs, and gaming consoles.</p>
+      <a href="products.html" class="btn" data-i18n="shopNow">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" data-i18n="whyChooseUs">Why Choose Us?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-shipping-fast"></i>
+        </div>
+        <h3 data-i18n="freeDelivery">Free Delivery</h3>
+        <p data-i18n="freeDeliveryDesc">On all orders over $100</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-tools"></i>
+        </div>
+        <h3 data-i18n="maintenance">Maintenance Services</h3>
+        <p data-i18n="maintenanceDesc">Professional tech support & repair</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3 data-i18n="support">24/7 Support</h3>
+        <p data-i18n="supportDesc">We’re always here for you</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" data-i18n="featuredProducts">Featured Products</h2>
+    <div class="products-grid">
+      <div class="product-card" data-product='{"id":1,"name":"iPhone 15 Pro","price":999,"image":"https://images.unsplash.com/photo-1694341703552-7b1a0a5f4d7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"}'>
+        <img src="./images/iphone 15.jfif" alt="iPhone 15 Pro" class="product-img">
+        <div class="product-info">
+          <h3 class="product-title" data-i18n="iphone15">iPhone 15 Pro</h3>
+          <p data-i18n="iphoneDesc">Latest Apple smartphone with A17 chip</p>
+          <div class="product-price">$999</div>
+          <button class="btn add-to-cart" data-i18n="addToCart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-product='{"id":2,"name":"MacBook Air M2","price":1199,"image":"https://images.unsplash.com/photo-1639762681057-408e52192e55?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"}'>
+        <img src="./images/macbook.jfif" alt="MacBook Air" class="product-img">
+        <div class="product-info">
+          <h3 class="product-title" data-i18n="macbook">MacBook Air M2</h3>
+          <p data-i18n="macbookDesc">Ultra-thin laptop with 18-hour battery</p>
+          <div class="product-price">$1,199</div>
+          <button class="btn add-to-cart" data-i18n="addToCart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-product='{"id":3,"name":"Gaming PC RTX 4080","price":2499,"image":"https://images.unsplash.com/photo-1593642702766-619e7a2e9f78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"}'>
+        <img src="./images/game pc.jfif" alt="Gaming PC" class="product-img">
+        <div class="product-info">
+          <h3 class="product-title" data-i18n="gamingPc">Gaming PC RTX 4080</h3>
+          <p data-i18n="gamingPcDesc">High-performance desktop for gamers</p>
+          <div class="product-price">$2,499</div>
+          <button class="btn add-to-cart" data-i18n="addToCart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-product='{"id":4,"name":"PlayStation 5","price":499,"image":"https://images.unsplash.com/photo-1614329450973-2de724d8c24f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"}'>
+        <img src="./images/ps5.jfif" alt="PlayStation 5" class="product-img">
+        <div class="product-info">
+          <h3 class="product-title" data-i18n="ps5">PlayStation 5</h3>
+          <p data-i18n="ps5Desc">Next-gen gaming console with 4K support</p>
+          <div class="product-price">$499</div>
+          <button class="btn add-to-cart" data-i18n="addToCart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 2rem;">
+      <a href="products.html" class="btn btn-outline" data-i18n="viewAll">View All Products</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Issa Corporation</h3>
+        <p data-i18n="footerDesc">Your trusted partner for all tech needs since 2020.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/share/1EVJDTwhAn/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/t.ibrahimissa?igsh=ZXplMnc0cW8za2Nz" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/963992081031" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="quickLinks">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="home">Home</a></li>
+          <li><a href="products.html" data-i18n="products">Products</a></li>
+          <li><a href="contact.html" data-i18n="contact">Contact Us</a></li>
+          <li><a href="login.html" data-i18n="login">Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="contactInfo">Contact Info</h3>
+        <ul class="footer-links">
+          <li><i class="fas fa-map-marker-alt"></i> Damascus, Syria</li>
+          <li><i class="fas fa-phone"></i> +963992081031</li>
+          <li><i class="fas fa-envelope"></i> ebrahimiesa6@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright" data-i18n="footerRights">© 2025 Issa Corporation. All rights reserved.</div>
+  </footer>
+
+  <div id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
